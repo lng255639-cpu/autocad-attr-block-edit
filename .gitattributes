@@ -1,0 +1,2 @@
+# CATT.lsp 是 Big5 + CRLF：git 不得轉換任何位元組
+*.lsp -text
